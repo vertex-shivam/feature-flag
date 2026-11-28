@@ -8,7 +8,7 @@ function App() {
     const [lastChecked, setLastChecked] = useState("");
     const [testAgain, setTestAgain] = useState(0);
 
-    const health_endpoint = `${import.meta.env.VITE_BASE_URL}/api/health`;
+    const health_endpoint = `${BASE_URL}/api/health`;
 
 
     useEffect(() => {
